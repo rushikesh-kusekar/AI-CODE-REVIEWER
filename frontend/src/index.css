@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 antialiased font-sans transition-colors duration-200;
+  }
+}
+
+/* Glassmorphism Classes dynamically adapting to themes */
+.glass-panel {
+  @apply bg-white/70 dark:bg-slate-950/45 border-slate-200/80 dark:border-white/5 backdrop-blur-md;
+  border-width: 1px;
+}
+
+.glass-card {
+  @apply bg-white/40 dark:bg-slate-900/35 border-slate-200/60 dark:border-white/5 backdrop-blur-lg;
+  border-width: 1px;
+}
+
+.glass-input {
+  @apply bg-white/90 border-slate-200 dark:bg-slate-950/50 dark:border-white/10 text-slate-900 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500 rounded-xl px-4 py-2 transition-all duration-200 outline-none;
+}
+
+.glass-input:focus {
+  @apply border-indigo-500 ring-2 ring-indigo-500/20;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-200/20 dark:bg-slate-900/50;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-indigo-500/20 dark:bg-indigo-500/30 rounded-lg hover:bg-indigo-500/50 transition-colors;
+}
+
+/* Custom animated gradient backgrounds */
+.bg-glow-purple {
+  background: radial-gradient(circle at 30% 30%, rgba(139, 92, 246, 0.08) 0%, transparent 50%);
+}
+
+.bg-glow-indigo {
+  background: radial-gradient(circle at 70% 70%, rgba(99, 102, 241, 0.08) 0%, transparent 50%);
+}
+
+/* Pre syntax highlighting tags */
+pre, code {
+  font-family: 'Fira Code', 'Consolas', 'Courier New', Courier, monospace;
+}

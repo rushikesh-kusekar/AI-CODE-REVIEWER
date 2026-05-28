@@ -1,0 +1,23 @@
+# Databases
+sql_app.db
+backend/sql_app.db
+
+# Python Virtual Environment and Cache
+venv/
+__pycache__/
+*.pyc
+.env
+backend/.env
+backend/check_users.py
+backend/seed.py
+
+# Node/React Dependencies and Build
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Editors and System Files
+.vscode/
+.idea/
+.DS_Store
+*.log
