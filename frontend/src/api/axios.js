@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Read backend URL from environment variables, fallback to local FastAPI default port 8000
-const API_BASE_URL = import.meta.env.VITE_API_URL || 'http://localhost:8000';
+const API_BASE_URL = import.meta.env.VITE_API_URL || 'https://ai-code-reviewer-api-dhly.onrender.com';
 
 const api = axios.create({
   baseURL: API_BASE_URL,
